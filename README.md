@@ -15,5 +15,5 @@ This is a simple multi-page static website developed as part of the Web Essentia
 
 ## Author
 - Name: Sajita Shrestha
-- Program: BITM
+- Program: BITM 2nd sem
 - Roll no: 45
